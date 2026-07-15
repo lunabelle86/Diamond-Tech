@@ -1,0 +1,17 @@
+.logo {
+  height: 40px;
+  width: 40px;
+  object-fit: cover;
+}
+
+.nav-item .nav-link{
+    color: black
+}
+
+h4 {
+    font-size: 100px;
+}
+
+.contact-us {
+    background-color: #f8f9fa;
+}
